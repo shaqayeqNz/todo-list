@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="style.css">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
+
 <body>
     <div class="container">
         <h2 class="head">
@@ -14,48 +16,25 @@
         </h2>
 
         <div class="create-todo">
-            <input type="text" id="inputTodo">
-            <button>
-                <i class="bx bx-plus" ></i>
+            <input onkeypress="enterKey(event)" type="text" id="inputTodo" placeholder="Add some todo ...">
+            <button onclick="addTodo()">
+                <i class="bx bx-plus"></i>
             </button>
         </div>
 
         <div class="task-list">
-            <div class="task">
-                <button class="check-btn">
-                    <i class="bx bx-check" ></i>
-                </button>
-                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore eos similique velit inventore repellendus accusamus quae praesentium corrupti fuga minima, earum ad maxime in sequi vitae rerum nobis saepe neque?</span>
-                <button class="delete-btn">
-                    <i class="bx bx-trash" ></i>
-                </button>
-            </div>
-            <div class="task-list">
-            <div class="task">
-                <button class="check-btn">
-                    <i class="bx bx-check" ></i>
-                </button>
-                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore eos similique velit inventore repellendus accusamus quae praesentium corrupti fuga minima, earum ad maxime in sequi vitae rerum nobis saepe neque?</span>
-                <button class="delete-btn">
-                    <i class="bx bx-trash" ></i>
-                </button>
-            </div><div class="task-list">
-            <div class="task">
-                <button class="check-btn">
-                    <i class="bx bx-check" ></i>
-                </button>
-                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore eos similique velit inventore repellendus accusamus quae praesentium corrupti fuga minima, earum ad maxime in sequi vitae rerum nobis saepe neque?</span>
-                <button class="delete-btn">
-                    <i class="bx bx-trash" ></i>
-                </button>
-            </div>
-            <div class="foot">
-                <span>You have <span id="countPendingTasks"> 0 </span>pending tasks</span>
-                <button>Clear All</button>
-            </div>
+
+        </div>
+
+        <div class="foot">
+            <span>You have <span id="countPendingTasks">0</span>
+                pending tasks
+            </span>
+            <button onclick="clearAll()">Clear All</button>
         </div>
     </div>
 
     <script src="script.js"></script>
 </body>
+
 </html>
