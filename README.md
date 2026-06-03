@@ -44,4 +44,4 @@ Completed tasks are visually marked and excluded from the pending task counter.
 
 ## Author
 
-Shaghayegh
+ShaghayeghNz
