@@ -2,6 +2,10 @@
 
 A simple and responsive Todo List application built with HTML, CSS, and JavaScript.
 
+## Preview
+
+![Calculator Screenshot](./assets/todo-list.png)
+
 ## Features
 
 * Add new tasks
